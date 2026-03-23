@@ -1,7 +1,5 @@
 # BACADAS Code Workflow Guide
 
-This document explains how the project works from start to finish, in plain language.
-
 ## 1) What This Project Is
 
 BACADAS stands for **Blockchain-Based Adaptive Cloud Data Auditing System**.
@@ -274,7 +272,7 @@ python main.py --full
 python main.py --tamper
 ```
 
-## 9) Beginner Mental Model
+## 9) Summarized
 
 Think of BACADAS as a loop with 3 repeating decisions:
 
