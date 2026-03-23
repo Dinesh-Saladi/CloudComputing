@@ -1,0 +1,379 @@
+Mode: FULL (1000 users, 288 ticks)
+
+╭─────────────────────────────────────────────────────╮
+│ BACADAS SIMULATION                                  │
+│ Users: 1000 | Ticks: 288 | Duration: 72h | Seed: 42 │
+╰─────────────────────────────────────────────────────╯
+
+Step 1: Generating users... ✓ 1000 users (80 insider threats)
+Step 2: Setting up PDP file data... ✓ 1000 user files initialized
+Step 3: Running initial risk pipeline... ✓ 4-stage pipeline complete
+Step 4: Initializing adaptive scheduler... ✓ θ_L=0.2520  θ_H=0.5000
+Step 5: Initializing blockchain... ✓ Blockchain ready
+Step 6: Initializing traditional auditor... ✓ 6-hour uniform baseline ready
+Step 7: Scheduling anomaly injections... ✓ 80 events scheduled
+
+═══ SIMULATION START ═══
+
+[TICK 010 | Sim Time: 002.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.25  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=410  HIGH=90
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✗ user_0057: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #44 committed | Entries: 10 | MerkleRoot: 42adc232e193...
+  Traditional: No audit this tick (next at tick 024)
+
+[TICK 020 | Sim Time: 005.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.25  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=410  HIGH=90
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✗ user_0068: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ⛓  Blockchain: Block #89 committed | Entries: 10 | MerkleRoot: 4b78cf0723c2...
+  Traditional: No audit this tick (next at tick 024)
+
+[TICK 030 | Sim Time: 007.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.24  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=416  HIGH=84
+  ✗ user_0038: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #174 committed | Entries: 10 | MerkleRoot: e9eb627f7673...
+  Traditional: No audit this tick (next at tick 048)
+
+[TICK 040 | Sim Time: 010.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.24  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=416  HIGH=84
+  ✗ user_0038: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #216 committed | Entries: 10 | MerkleRoot: d5986b50146c...
+  Traditional: No audit this tick (next at tick 048)
+
+[TICK 050 | Sim Time: 012.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.23  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=417  HIGH=83
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #299 committed | Entries: 10 | MerkleRoot: 30bf2ce65f00...
+  Traditional: No audit this tick (next at tick 072)
+
+[TICK 060 | Sim Time: 015.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.23  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #342 committed | Entries: 10 | MerkleRoot: 748349920dd3...
+  Traditional: No audit this tick (next at tick 072)
+
+[TICK 070 | Sim Time: 017.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.23  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=420  HIGH=80
+  ✗ user_0038: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #382 committed | Entries: 10 | MerkleRoot: 837b889ca3b2...
+  Traditional: No audit this tick (next at tick 072)
+
+[TICK 080 | Sim Time: 020.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.23  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=420  HIGH=80
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #464 committed | Entries: 10 | MerkleRoot: c1d0f991b47a...
+  Traditional: No audit this tick (next at tick 096)
+  ⚡ Anomaly injected for user_0146
+
+[TICK 090 | Sim Time: 022.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=422  HIGH=78
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✗ user_0057: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #507 committed | Entries: 10 | MerkleRoot: 7b2ed5f17361...
+  Traditional: No audit this tick (next at tick 096)
+  ⚡ Anomaly injected for user_0708
+
+[TICK 100 | Sim Time: 025.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=421  HIGH=79
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #638 committed | Entries: 10 | MerkleRoot: dde689dfb026...
+  Traditional: No audit this tick (next at tick 120)
+
+[TICK 110 | Sim Time: 027.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=421  HIGH=79
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✗ user_0068: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ⛓  Blockchain: Block #682 committed | Entries: 10 | MerkleRoot: 19609d0a7d30...
+  Traditional: No audit this tick (next at tick 120)
+  ⚡ Anomaly injected for user_0558
+
+[TICK 120 | Sim Time: 030.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=420  HIGH=80
+  ✓ user_0001: Audit triggered → PDP PASS
+  ✓ user_0002: Audit triggered → PDP PASS
+  ✓ user_0004: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #768 committed | Entries: 10 | MerkleRoot: 0361fb1cba2a...
+  Traditional: 1000 audits this cycle
+
+[TICK 130 | Sim Time: 032.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✗ user_0057: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #812 committed | Entries: 10 | MerkleRoot: eff323ed057d...
+  Traditional: No audit this tick (next at tick 144)
+
+[TICK 140 | Sim Time: 035.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #858 committed | Entries: 10 | MerkleRoot: c1e4258ce07d...
+  Traditional: No audit this tick (next at tick 144)
+
+[TICK 150 | Sim Time: 037.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✗ user_0038: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #948 committed | Entries: 10 | MerkleRoot: d94318d9f1e4...
+  Traditional: No audit this tick (next at tick 168)
+
+[TICK 160 | Sim Time: 040.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✗ user_0068: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ⛓  Blockchain: Block #996 committed | Entries: 10 | MerkleRoot: 2535d91a8661...
+  Traditional: No audit this tick (next at tick 168)
+
+[TICK 170 | Sim Time: 042.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✗ user_0068: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ⛓  Blockchain: Block #1085 committed | Entries: 10 | MerkleRoot: dba7c531cd64...
+  Traditional: No audit this tick (next at tick 192)
+
+[TICK 180 | Sim Time: 045.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1133 committed | Entries: 10 | MerkleRoot: 908771cef9ea...
+  Traditional: No audit this tick (next at tick 192)
+
+[TICK 190 | Sim Time: 047.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✗ user_0038: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1180 committed | Entries: 10 | MerkleRoot: e5988713760d...
+  Traditional: No audit this tick (next at tick 192)
+
+[TICK 200 | Sim Time: 050.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✗ user_0057: Audit triggered → PDP FAIL ← TAMPER DETECTED ⛔
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1318 committed | Entries: 10 | MerkleRoot: 58b7274840c0...
+  Traditional: No audit this tick (next at tick 216)
+
+[TICK 210 | Sim Time: 052.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1365 committed | Entries: 10 | MerkleRoot: ff7f35afafed...
+  Traditional: No audit this tick (next at tick 216)
+
+[TICK 220 | Sim Time: 055.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1456 committed | Entries: 10 | MerkleRoot: 1d693f88ac07...
+  Traditional: No audit this tick (next at tick 240)
+
+[TICK 230 | Sim Time: 057.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1505 committed | Entries: 10 | MerkleRoot: 8ec7085165fb...
+  Traditional: No audit this tick (next at tick 240)
+
+[TICK 240 | Sim Time: 060.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0000: Audit triggered → PDP PASS
+  ✓ user_0000: Audit triggered → PDP PASS
+  ✓ user_0001: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1596 committed | Entries: 10 | MerkleRoot: dc46ea4b58da...
+  Traditional: 1000 audits this cycle
+
+[TICK 250 | Sim Time: 062.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1643 committed | Entries: 10 | MerkleRoot: 1ad5d79816e0...
+  Traditional: No audit this tick (next at tick 264)
+
+[TICK 260 | Sim Time: 065.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1691 committed | Entries: 10 | MerkleRoot: 9c616cfc857b...
+  Traditional: No audit this tick (next at tick 264)
+
+[TICK 270 | Sim Time: 067.5h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1782 committed | Entries: 10 | MerkleRoot: d7c9bf93b8b4...
+  Traditional: No audit this tick (next at tick 288)
+
+[TICK 280 | Sim Time: 070.0h] ────────────────────────────────────────
+  Thresholds recalibrated: θ_L=0.22  θ_H=0.50
+  Tier distribution: LOW=500  MEDIUM=418  HIGH=82
+  ✓ user_0038: Audit triggered → PDP PASS
+  ✓ user_0057: Audit triggered → PDP PASS
+  ✓ user_0068: Audit triggered → PDP PASS
+  ⛓  Blockchain: Block #1830 committed | Entries: 10 | MerkleRoot: cf8229ea8936...
+  Traditional: No audit this tick (next at tick 288)
+
+═══ SIMULATION COMPLETE ═══
+
+Running tamper test...
+  ✓ 5 tamper tests completed
+
+
+╭────────────────────────────────────────────────────────────────────╮
+│                                                                    │
+│    BACADAS vs TRADITIONAL UNIFORM AUDITING — 72-HOUR SIMULATION    │
+│    FINAL COMPARISON REPORT                                         │
+│                                                                    │
+╰────────────────────────────────────────────────────────────────────╯
+
+SECTION 1: AUDIT OVERHEAD COMPARISON
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric                                 ┃    Traditional ┃            BACADAS ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━┩
+│ Total audits performed (72h)           │          11000 │              18612 │
+│ Audits on LOW-risk users               │           5500 │               1146 │
+│ Audits on HIGH-risk users              │            902 │              12379 │
+│ Avg audits per LOW user                │           11.0 │                2.3 │
+│ Avg audits per HIGH user               │           11.0 │              151.0 │
+│ Wasted audits (LOW users)              │           5500 │               1146 │
+│ Overhead reduction for LOW users       │       baseline │ 79.2% fewer audits │
+└────────────────────────────────────────┴────────────────┴────────────────────┘
+
+SECTION 2: THREAT DETECTION PERFORMANCE
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric                                 ┃    Traditional ┃            BACADAS ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━┩
+│ HIGH-risk users detected (out of 80)   │          75/80 │              80/80 │
+│ Avg detection latency (min)            │      ~1172 min │              0 min │
+│ Max detection latency (min)            │      ~2880 min │              0 min │
+│ Detection speed improvement            │       baseline │       12.0x faster │
+│ PDP FAIL events caught                 │            174 │               2456 │
+│ False positives (LOW flagged HIGH)     │            N/A │                  2 │
+└────────────────────────────────────────┴────────────────┴────────────────────┘
+
+SECTION 3: RISK PIPELINE ANALYTICS
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric                                 ┃                                Value ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Mean linear risk score                 │                               0.2999 │
+│ Mean anomaly score (IF)                │                               0.2152 │
+│ Mean composite score                   │                               0.2745 │
+│ Final θ_L / θ_H                        │                      0.2186 / 0.5000 │
+│ Tier distribution (LOW/MED/HIGH)       │                       500 / 418 / 82 │
+│ Total tier transitions                 │                                  102 │
+│ Insider threats correctly flagged      │                         80/80 (100%) │
+└────────────────────────────────────────┴──────────────────────────────────────┘
+
+SECTION 4: BLOCKCHAIN INTEGRITY
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric                                 ┃    Traditional ┃            BACADAS ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━┩
+│ Log storage method                     │   Central list │         Blockchain │
+│ Tamper detectable                      │           NO ✗ │              YES ✓ │
+│ Single point of failure                │          YES ✗ │               NO ✓ │
+│ Total entries committed                │          11000 │              18612 │
+│ Blocks created                         │            N/A │               1862 │
+│ Merkle verifications (all pass?)       │            N/A │        1862/1862 ✓ │
+│ Chain integrity                        │            N/A │           INTACT ✓ │
+└────────────────────────────────────────┴────────────────┴────────────────────┘
+
+SECTION 5: TAMPER TEST RESULTS
+  Tamper attempt 1: Modified entry #3203 audit_result PASS→FAIL
+    → Chain break detected at index 3203 ✓
+  Tamper attempt 2: Modified entry #6019 risk_tier LOW→HIGH
+    → Chain break detected at index 6019 ✓
+  Tamper attempt 3: Modified entry #7474 audit_result PASS→FAIL
+    → Chain break detected at index 7474 ✓
+  Tamper attempt 4: Modified entry #16395 risk_tier HIGH→LOW
+    → Chain break detected at index 16395 ✓
+  Tamper attempt 5: Modified entry #16773 audit_result PASS→FAIL
+    → Chain break detected at index 16773 ✓
+
+  Result: 5/5 tamper attempts detected (probability = 1 - 2^-256) ✓
+
+SECTION 6: FORMAL THEOREM VERIFICATION
+  Theorem 1 (Tamper Detection):
+    → All 5 injected tamper attempts detected via hash chain ✓
+    → Detection probability: 1 - 2^-256 (SHA-256 collision resistance) ✓
+
+  Theorem 2 (12x Monitoring Improvement):
+    → BACADAS HIGH-risk audit interval: 30 min
+    → Traditional audit interval:       360 min
+    → Actual improvement ratio:         12x (paper predicts 12x) ✓
+
+  Theorem 3 (Risk Score Sensitivity):
+    → Benign users max composite score:    0.5538 (above θ_L=0.2186 ~)
+    → Insider threat users min score:      0.6555 (above θ_H=0.5000 ✓)
+    → Isolation Forest caught 0 additional anomalies missed by linear scoring
+
+SECTION 7: SUMMARY VERDICT
+╭─────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                         │
+│    BACADAS conclusively outperforms Traditional Auditing:                               │
+│    • 12.0x faster threat detection for high-risk users                                  │
+│    • 79% fewer wasted audits on low-risk users                                          │
+│    • 100% tamper detection vs 0% for central TPA log                                    │
+│    • Isolation Forest caught 0 extra anomalies                                          │
+│    • Cryptographically proven integrity: 1 - 2^-256                                     │
+│                                                                                         │
+╰─────────────────────────────────────────────────────────────────────────────────────────╯
+
+════════════════════════════════════════════════════════════════════════
+
